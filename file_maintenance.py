@@ -1,7 +1,7 @@
 import tkinter as tk
 from tkinter import messagebox, ttk
 
-# --- CONFIGURATION & STYLING ---
+# CONFIGURATION & STYLING
 BG_COLOR = "#eaf2f2"
 SIDEBAR_COLOR = "#006b75"
 HEADER_COLOR = "#005b5c"
@@ -9,7 +9,7 @@ BUTTON_COLOR = "#1d828a"
 TEXT_COLOR = "white"
 CAT_BTN_COLOR = "#dcf2f1"
 
-# --- CATEGORY CONFIGURATION (All 8 Maintenance Modules) ---
+# CATEGORY CONFIGURATION(All 8 Maintenance Modules)
 MAINTENANCE_CONFIG = {
     "1. Hospital Maintenance": {
         "file": "hospitals.txt",
@@ -46,7 +46,7 @@ MAINTENANCE_CONFIG = {
 }
 
 
-# --- PERSISTENT FILE OPERATIONS ---
+# PERSISTENT FILE OPERATIONS
 def load_records_from_file(filename):
     records = []
     try:
@@ -67,7 +67,7 @@ def save_records_to_file(filename, records):
             f.write(",".join(record) + "\n")
 
 
-# --- MAIN APPLICATION CLASS ---
+# MAIN APPLICATION CLASS
 class CentralizedSystemApp:
 
     def __init__(self, root):
@@ -164,7 +164,7 @@ class CentralizedSystemApp:
     def show_placeholder(self, module_name):
         self.clear_content()
 
-    # --- MAIN CATEGORY SELECTION MENU ---
+    # MAIN CATEGORY SELECTION MENU
     def show_file_maintenance(self):
         self.clear_content()
 
@@ -210,7 +210,7 @@ class CentralizedSystemApp:
                 **cat_btn_style,
             ).pack(fill="x", pady=2, ipady=4, padx=5)
 
-    # --- DYNAMIC CRUD MODULE FOR ANY CATEGORY ---
+    # DYNAMIC CRUD MODULE FOR ANY CATEGORY
     def show_generic_crud(self, category_name):
         self.clear_content()
 
@@ -309,7 +309,7 @@ class CentralizedSystemApp:
 
         self.refresh_table()
 
-    # --- CRUD ACTIONS & VALIDATIONS ---
+    # CRUD ACTIONS & VALIDATIONS
     def refresh_table(self, data_list=None):
         for item in self.tree.get_children():
             self.tree.delete(item)
