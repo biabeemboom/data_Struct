@@ -45,7 +45,6 @@ MAINTENANCE_CONFIG = {
     },
 }
 
-
 # PERSISTENT FILE OPERATIONS
 def load_records_from_file(filename):
     records = []
@@ -60,12 +59,10 @@ def load_records_from_file(filename):
         pass
     return records
 
-
 def save_records_to_file(filename, records):
     with open(filename, "w") as f:
         for record in records:
             f.write(",".join(record) + "\n")
-
 
 # MAIN APPLICATION CLASS
 class CentralizedSystemApp:
